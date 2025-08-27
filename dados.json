@@ -1,0 +1,37 @@
+[
+    {
+        "produto"  :    {
+            "prod1"   :   "Cachorro",
+            "prod2"   :    "Gato",
+            "prod3"   :   "Paraguaio"
+        }
+    },
+    {
+        "vendedor"  :   {
+            "vend4"   :   "Vendedor: Lucas",
+            "vend5"   :   "Vendedor: Jennifer",
+            "vend6"   :   "Vendedor: Laura"
+        }
+    },
+    {
+        "preco"  :   {
+            "preco7"  :   "897.99",
+            "preco8"    :   "689.99",
+            "preco9"    :   "1999.99"    
+        }
+    },
+    {
+        "imagemProdutos"    :   {
+                "imagem10"   :   "<img src='img/1.jpg' width:'300px>'",
+                "imagem11"   :   "<img src='img/2.jpg' width:'300px>",
+                "imagem12"   :   "<img src='img/3.jpg' width:'300px>"
+        }
+    },
+    {
+        "cliente"   :   {
+            "cliente13"    :    "Comprador: Juan",
+            "cliente14"    :    "Comprador: Kauã",
+            "cliente15"    :    "Comprador: Italo"
+        }
+    }
+]
